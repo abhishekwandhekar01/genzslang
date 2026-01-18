@@ -1,0 +1,12 @@
+# node
+node_modules/
+
+# env files
+.env
+
+# build files
+build/
+dist/
+
+# OS
+.DS_Store

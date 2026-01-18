@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: radial-gradient(circle at top left, #2b1c3a, #0b0d14);
+  color: white;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+.add-slang-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.add-slang-btn {
+  background: linear-gradient(135deg, #ff7a18, #ff4d6d);
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.add-form {
+  margin-top: 20px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.add-form button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #22d3ee;
+  color: black;
+}
+
+.search-box {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px 44px 14px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.search-box input:focus {
+  border-color: #22d3ee;
+}
+
+.sparkle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.slang-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+/* CARD */
+.slang-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.slang-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.title h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.emoji {
+  font-size: 1.6rem;
+}
+
+/* LIKE PILL */
+.likes {
+  background: rgba(255,255,255,0.1);
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* CATEGORY */
+.category {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.75rem;
+  color: #ff8a4c;
+  letter-spacing: 1px;
+}
+
+/* TEXT */
+.meaning {
+  margin-top: 12px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* EXAMPLE */
+.example {
+  margin-top: 16px;
+  padding: 12px;
+  border-left: 3px solid #22d3ee;
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+/* DELETE */
+.delete-btn {
+  margin-top: 16px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: rgba(255,255,255,0.1);
+}
+.external-card {
+  margin-top: 40px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+}
